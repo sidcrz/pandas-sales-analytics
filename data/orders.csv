@@ -1,0 +1,9 @@
+order_id,customer_id,product,amount,date
+101,1,Laptop,1200,2024-05-01
+102,2,Phone,800,2024-05-02
+103,1,Mouse,25,2024-05-03
+104,3,Keyboard,75,2024-05-04
+105,4,Monitor,250,2024-05-05
+106,5,Laptop,1100,2024-05-06
+107,2,Headphones,150,2024-05-07
+108,4,Mouse,20,2024-05-08
